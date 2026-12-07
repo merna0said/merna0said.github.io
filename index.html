@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merna Said</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+<style>
+/* VOICE  formal academic homepage, quiet and exact
+   IDEA   a faculty site with one page per topic: home, publications, talks, teaching, CV, awards, design, blog
+   PICTURE none; dated lists and clean type carry each page
+   COLOUR white ground, near-black ink, grey rules, blue #1a5fd0 on links and on every hover
+   TYPE   Source Serif 4 headings, Inter text
+   LAYOUT top navigation, one 860px column per page; dates hang left on wide screens, stack on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131416);--ink:light-dark(#1b1b1b,#e8e8e8);--soft:light-dark(#5c5c5c,#a6a6a6);--line:light-dark(#e3e3e3,#2b2c2f);--blue:light-dark(#1a5fd0,#7fb0ff);--bluebg:light-dark(#eef4ff,#172235)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--blue);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:10px;min-height:58px;flex-wrap:wrap;padding-block:6px}
+.brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:19px;color:var(--ink);margin-right:auto}
+.brand:hover{color:var(--blue);text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:2px}
+.links a{color:var(--soft);font-size:15px;padding:8px 10px;border-radius:6px;transition:color .15s,background .15s}
+.links a:hover,.links a:focus-visible{color:var(--blue);background:var(--bluebg);text-decoration:none}
+.links a.on{color:var(--blue);font-weight:600}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#home">Merna Said</a>
+  <div class="links" id="links">
+    <a href="#home">Home</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#cv">CV</a><a href="#awards">Awards</a><a href="#design">Design work</a><a href="#blog">Blog</a>
+  </div>
+</div></nav>
+
+<style>
+main{padding-block:clamp(32px,5vw,56px) 56px}
+.page h1{font-size:clamp(32px,4.6vw,42px);letter-spacing:-.01em;margin-bottom:6px}
+.page>.wrap>h2{font-size:clamp(28px,3.6vw,34px);margin-bottom:20px}
+.page p{margin:0 0 14px;max-width:68ch}
+.role{font-size:18px;color:var(--soft);margin:0 0 16px}
+.row{display:flex;flex-wrap:nowrap;gap:6px;margin:0 0 26px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.row .btn{flex:none;font-size:14px;padding:7px 12px}
+.btn{font-size:14.5px;font-weight:500;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;transition:color .15s,border-color .15s,background .15s}
+.btn{display:inline-flex;align-items:center;gap:8px}
+.btn i{font-size:16px;width:16px;text-align:center}
+.btn:hover,.btn:focus-visible{color:#fff;border-color:var(--brand,#1a5fd0);background:var(--brand,#1a5fd0);text-decoration:none}
+.b-mail{--brand:#1a5fd0}.b-sch{--brand:#4285F4}.b-orc{--brand:#7a9c1f}.b-in{--brand:#0A66C2}.b-be{--brand:#111111}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:6px}
+.hrow h1{margin:0}
+.btn.cvdl{color:#fff;background:#111;border-color:#111;border-radius:4px;padding:10px 20px;font-weight:600}
+.btn.cvdl:hover,.btn.cvdl:focus-visible{background:#3a3a3a;border-color:#3a3a3a;color:#fff}
+:root[data-theme=dark] .btn.cvdl{background:#f2f2f2;border-color:#f2f2f2;color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.cvdl{background:#f2f2f2;border-color:#f2f2f2;color:#111}}
+.h3{font-size:22px;margin:30px 0 10px}
+.ri{margin:0;padding-left:1.2em}
+.ri li{margin-bottom:5px}
+.ri b{font-weight:600}
+.dl{list-style:none;margin:0;padding:0}
+.dl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dl li:last-child{border-bottom:0}
+.dl time{color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.dl b{font-weight:600}
+.ex{list-style:none;margin:0 0 8px;padding:0}
+.ex li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ex li:last-child{border-bottom:0}
+.ex .when{color:var(--soft);font-size:15px;white-space:nowrap}
+.ex h3{font-size:18.5px}
+.ex .org{color:var(--soft);margin:1px 0 5px}
+.ex p{margin:0;font-size:15px;color:var(--soft)}
+.ex ul{margin:4px 0 0;padding-left:1.1em;font-size:15px;color:var(--soft)}
+.sub{font-size:14px;font-weight:600;color:var(--soft);margin:26px 0 2px}
+@media(max-width:560px){.dl li,.ex li{grid-template-columns:1fr;gap:2px}}
+</style>
+<main id="main">
+
+<section class="page" data-p="home"><div class="wrap">
+  <div class="hrow"><h1>Merna Said Mohamed</h1><a class="btn cvdl" href="Merna_Said_CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+  <p class="role">PhD Candidate &amp; Assistant Lecturer, German International University (GIU), Cairo</p>
+  <div class="row">
+    <a class="btn b-mail" href="mailto:merna0said@gmail.com" title="merna0said@gmail.com"><i class="fa-solid fa-envelope"></i>Email</a>
+    <a class="btn b-sch" href="https://scholar.google.com/citations?user=fQIMCIUAAAAJ"><i class="ai ai-google-scholar"></i>Google Scholar</a>
+    <a class="btn b-orc" href="https://orcid.org/0009-0000-1707-9868"><i class="ai ai-orcid"></i>ORCID</a>
+    <a class="btn b-in" href="https://www.linkedin.com/in/merna-said-761534167"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
+    <a class="btn b-be" href="https://www.behance.net/Merna0saiddb18"><i class="fa-brands fa-behance"></i>Behance</a>
+  </div>
+  <p>I am a PhD candidate and Assistant Lecturer at the Faculty of Informatics and Computer Science, German International University (GIU) in Cairo. My doctoral research applies explainable AI to smart greenhouse agriculture and water management, so that the models behind irrigation and water reuse are transparent enough for growers and engineers to trust.</p>
+  <p>I hold an MSc in Computer Information Systems from the Arab Academy for Science, Technology &amp; Maritime Transport, with a thesis on explainable AI for stroke detection, and a BSc from the National Egyptian E-Learning University, where I ranked first in my class. Alongside research I have worked as a UI/UX designer for web and mobile products since 2018.</p>
+  <h2 class="h3">Research interests</h2>
+  <ul class="ri">
+    <li><b>Explainable AI</b> — SHAP, LIME, counterfactuals and surrogate models</li>
+    <li><b>Smart greenhouses</b> — edge, fog and cloud architectures for controlled-environment agriculture</li>
+    <li><b>Water management</b> — drain-water quality prediction and reuse in soilless and vertical farming</li>
+    <li><b>Multimodal machine learning</b> — images, text and sensor data, from clinical decision support to agriculture</li>
+    <li><b>Circular bioeconomy</b> — treated wastewater as a resource for crop irrigation</li>
+  </ul>
+  <h2 class="h3">News</h2>
+  <ul class="dl">
+    <li><time>Jun 2026</time><div><b>2nd place in the BiNE Hackathon</b> during the BiNE-ENGAGE program at Hochschule Heilbronn, Germany.</div></li>
+    <li><time>Jun 2026</time><div><b>Paper published at IEEE CompSysTech 2026</b>, Ruse, Bulgaria, comparing computing paradigms for smart greenhouses. <a href="#publications">Publications</a></div></li>
+    <li><time>May 2026</time><div><b>Started the BiNE-ENGAGE exchange</b> at Hochschule Heilbronn (HHN): research meetings, workshops, the Innovation Park Artificial Intelligence and the FUTUROMUNDO festival.</div></li>
+    <li><time>Apr 2026</time><div><b>Presented a paper and a poster at IEEE 3SCEA 2026</b>, Cairo, hosted by Université Française d’Égypte. <a href="#talks">Talks</a></div></li>
+    <li><time>2024</time><div><b>Started my PhD</b> at GIU on explainable AI for greenhouse agriculture and water management.</div></li>
+    <li><time>2023</time><div><b>Led a UI/UX career circle</b> for women in tech at the CFYE and Embassy of the Netherlands event, hosted by Career 180. <a href="https://lnkd.in/p/d6-GBnfP">LinkedIn post</a></div></li>
+    <li><time>Nov 2022</time><div><b>Paper at AISI 2022</b> (Springer) on explainable AI for stroke detection, from my MSc thesis.</div></li>
+    <li><time>Sep 2022</time><div><b>Joined GIU</b> as an Assistant Lecturer.</div></li>
+  </ul>
+</div></section>
+
+<style>
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pubs li{position:relative;padding:14px 12px 14px 3em;border:1px solid transparent;border-bottom-color:var(--line);border-radius:8px;transition:border-color .15s,background .15s}
+.pubs li:hover{border-color:var(--blue);background:var(--bluebg)}
+.pubs li::before{counter-increment:p;content:"[" counter(p) "]";position:absolute;left:12px;top:14px;color:var(--soft)}
+.pubs .t{font-weight:600}
+.pubs .v{font-style:italic;color:var(--soft)}
+.badge{display:inline-block;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:4px;color:var(--ink)}
+</style>
+<section class="page" data-p="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <ol class="pubs">
+    <li><span class="t">Towards efficient smart greenhouses: A comparative study for evolving computing paradigms.</span> <b>M. Said</b>, N. Hamed, S. M. Moussa. <span class="v">2026 International Conference on Computer Systems and Technologies (CompSysTech)</span>, Ruse, Bulgaria, pp. 1–13, IEEE, 2026. <a href="https://doi.org/10.1109/CompSysTech69798.2026.11683053">DOI</a> <span class="badge">Paper</span></li>
+    <li><span class="t">Water reuse management in multilayer vertical farming irrigation systems guided by expert system.</span> <b>M. Said</b>, N. Ashraf, S. M. Moussa. <span class="v">2026 IEEE International Conference on Smart Sustainable Systems for Computer and Engineering Applications (3SCEA)</span>, Cairo, pp. 866–874, 2026. <a href="https://doi.org/10.1109/3SCEA68071.2026.11602803">DOI</a> <span class="badge">Paper</span></li>
+    <li><span class="t">Expert system for irrigation water reuse in multi-layer vertical farming.</span> <b>M. Said</b>, N. Ashraf, S. M. Moussa. <span class="v">IEEE 3SCEA 2026</span>, Cairo, 2026. <span class="badge">Poster</span></li>
+    <li><span class="t">Explainable artificial intelligence powered model for explainable detection of stroke disease.</span> <b>M. Said</b>, Y. Omar, S. Safwat, A. Salem. <span class="v">Proc. 8th International Conference on Advanced Intelligent Systems and Informatics (AISI 2022)</span>, Cairo, Springer LNDECT vol. 152, pp. 211–223, 2022. <a href="https://doi.org/10.1007/978-3-031-20601-6_20">DOI</a> <span class="badge">Paper</span></li>
+  </ol>
+  <p style="margin:16px 0 0;color:var(--soft);font-size:15px">Full list on <a href="https://scholar.google.com/citations?user=fQIMCIUAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0009-0000-1707-9868">ORCID</a>.</p>
+</div></section>
+
+<section class="page" data-p="talks"><div class="wrap">
+  <h2>Talks &amp; posters</h2>
+  <ul class="ex">
+    <li><div class="when">Apr 2026</div><div><h3>Water reuse management in multilayer vertical farming irrigation systems guided by expert system</h3><div class="org">Paper presentation · IEEE 3SCEA 2026, Fairmont, Cairo</div></div></li>
+    <li><div class="when">Apr 2026</div><div><h3>Expert system for irrigation water reuse in multi-layer vertical farming</h3><div class="org">Poster · IEEE 3SCEA 2026, Cairo</div></div></li>
+    <li><div class="when">2023</div><div><h3>UI/UX career circle for women in tech</h3><div class="org">Mentoring session · CFYE and Embassy of the Netherlands event, hosted by Career 180, Greek Campus, Cairo</div><p><a href="https://lnkd.in/p/d6-GBnfP">LinkedIn post</a></p></div></li>
+  </ul>
+</div></section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:26px;line-height:1.15;color:var(--ink)}
+.stat span{font-size:14px;color:var(--soft)}
+.inst{border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,26px);margin-bottom:18px}
+.ihead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.logo{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.logo img{display:block;height:42px;width:auto;max-width:180px}
+.when{font-size:14.5px;color:var(--soft);white-space:nowrap}
+.inst h3{font-size:20px}
+.inst .org{color:var(--soft);font-size:15px;margin:2px 0 0}
+.lbl{font-size:13.5px;font-weight:600;color:var(--soft);margin:18px 0 8px!important}
+.courses{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.courses li{position:relative;padding:7px 0 7px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.courses li::before{content:"";position:absolute;left:2px;top:15px;width:5px;height:5px;border-radius:50%;background:var(--soft)}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.courses{grid-template-columns:1fr}.logo img{height:36px}}
+</style>
+<section class="page" data-p="teaching"><div class="wrap">
+  <h2>Teaching</h2>
+  <div class="stats">
+    <div class="stat"><b>2019</b><span>teaching since</span></div>
+    <div class="stat"><b>16</b><span>courses taught</span></div>
+    <div class="stat"><b>2</b><span>universities</span></div>
+    <div class="stat"><b>BSc</b><span>thesis mentoring</span></div>
+  </div>
+
+  <article class="inst">
+    <div class="ihead"><div class="logo"><img src="giu.png" alt="German International University logo" width="155" height="42"></div><span class="when">Sep 2022 — now</span></div>
+    <h3>Assistant Lecturer</h3>
+    <p class="org">Faculty of Informatics and Computer Science, German International University (GIU), Cairo</p>
+    <p class="lbl">Courses</p>
+    <ul class="courses">
+      <li>Advanced Machine Learning</li><li>Introduction to Data Science</li>
+      <li>Introduction to Computer Science I &amp; II for Engineering</li><li>Programming III (C++)</li>
+      <li>Databases (MS SQL Server)</li><li>Human Computer Interaction</li>
+      <li>Software and Mobile Devices Security</li>
+    </ul>
+    <p class="lbl">Responsibilities</p>
+    <ul class="courses"><li>Mentoring bachelor students through their bachelor theses</li></ul>
+  </article>
+
+  <article class="inst">
+    <div class="ihead"><div class="logo"><img src="ecu.png" alt="Egyptian Chinese University logo" width="130" height="42"></div><span class="when">Feb 2019 — Sep 2022</span></div>
+    <h3>Teaching Assistant</h3>
+    <p class="org">Software Engineering &amp; IT Department, Faculty of Engineering and Technology, Egyptian Chinese University (ECU), Cairo</p>
+    <p class="lbl">Courses</p>
+    <ul class="courses">
+      <li>Data Mining and Artificial Intelligence</li><li>Computer and Network Security</li>
+      <li>Computer Programming 1</li><li>Database Systems</li>
+      <li>Software Engineering 1 &amp; 2</li><li>Human Computer Interaction</li>
+      <li>E-Learning Systems</li><li>Engineering Computation</li>
+      <li>Selected Topics in Software Applications</li><li>IT for Business and Pharmacy</li>
+    </ul>
+    <p class="lbl">Responsibilities</p>
+    <ul class="courses"><li>Academic advising</li><li>Course registration and student activities</li></ul>
+  </article>
+</div></section>
+
+<section class="page" data-p="cv"><div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px"><h2 style="margin:0">CV</h2><a class="btn cvdl" href="Merna_Said_CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+  <p class="sub" style="margin-top:8px">Education</p>
+  <ul class="ex">
+    <li><div class="when">2024 — now</div><div><h3>PhD, Informatics and Computer Science</h3><div class="org">German International University (GIU), Cairo</div><p>Explainable AI for smart greenhouse agriculture and water management.</p></div></li>
+    <li><div class="when">May — Jun 2026</div><div><h3>Exchange visit, BiNE-ENGAGE</h3><div class="org">Hochschule Heilbronn (HHN), Germany</div></div></li>
+    <li><div class="when">2019 — 2022</div><div><h3>MSc Computer Information Systems</h3><div class="org">Arab Academy for Science, Technology &amp; Maritime Transport, Cairo</div><p>Excellent, GPA 3.92/4.0. Thesis: Explainable Artificial Intelligence Powered Model.</p></div></li>
+    <li><div class="when">2014 — 2018</div><div><h3>BSc Computer and Information Science</h3><div class="org">National Egyptian E-Learning University (NEELU), Cairo</div><p>Excellent with Honors, GPA 3.87/4.0, ranked 1st.</p></div></li>
+  </ul>
+  <p class="sub">Academic positions</p>
+  <ul class="ex">
+    <li><div class="when">Sep 2022 — now</div><div><h3>Assistant Lecturer</h3><div class="org">German International University (GIU), Cairo</div></div></li>
+    <li><div class="when">Feb 2019 — Sep 2022</div><div><h3>Teaching Assistant</h3><div class="org">Egyptian Chinese University (ECU), Cairo</div></div></li>
+  </ul>
+  <p class="sub">Industry</p>
+  <ul class="ex">
+    <li><div class="when">Feb 2021 — now</div><div><h3>UI/UX Designer</h3><div class="org">Konsilmed, Germany</div></div></li>
+    <li><div class="when">Apr 2021 — Apr 2022</div><div><h3>UI/UX Designer</h3><div class="org">Codin Agency, Cairo</div></div></li>
+    <li><div class="when">Apr 2019 — Mar 2021</div><div><h3>UI/UX and Graphic Designer</h3><div class="org">TigrisNet, Cairo</div></div></li>
+    <li><div class="when">Nov 2018 — Feb 2019</div><div><h3>UI Designer / Developer (Trainee)</h3><div class="org">Arabia Net, Cairo</div></div></li>
+  </ul>
+  <p class="sub">Skills</p>
+  <ul class="ex">
+    <li><div class="when">AI &amp; data</div><div>Machine learning, explainable AI (SHAP, LIME), multimodal deep learning (PyTorch), expert systems, IoT and computer vision</div></li>
+    <li><div class="when">Programming</div><div>Python, C++, Java, JavaScript, HTML, CSS, MS SQL Server</div></li>
+    <li><div class="when">Design</div><div>UI/UX design (web and mobile), Adobe XD, Photoshop, Illustrator, InDesign</div></li>
+    <li><div class="when">Certificates</div><div>IBM Mobile Application Developer (Worklight Studio v6.2) · Graphic Design Diploma · CCNA, Excellent grade</div></li>
+  </ul>
+</div></section>
+
+<section class="page" data-p="awards"><div class="wrap">
+  <h2>Awards</h2>
+  <ul class="ex">
+    <li><div class="when">2026</div><div><h3>2nd place, BiNE Hackathon</h3><div class="org">BiNE-ENGAGE Program, Hochschule Heilbronn, Germany</div></div></li>
+    <li><div class="when">2018</div><div><h3>Ranked 1st, Bachelor's class</h3><div class="org">National Egyptian E-Learning University (NEELU)</div></div></li>
+    <li><div class="when">2018</div><div><h3>Graduation project recognition</h3><div class="org">ITAC / ITIDA (Project ID GP2018.R13.6) and the Academy of Scientific Research and Technology</div><p>Self-driving car project, Excellent grade.</p></div></li>
+  </ul>
+</div></section>
+
+<style>
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:4px;color:var(--ink);transition:border-color .15s,background .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--ink);background:var(--bg);text-decoration:none;transform:translateY(-2px);box-shadow:0 3px 0 var(--ink)}
+.card h3{font-size:18.5px}
+.card:hover h3,.card:hover .go{color:var(--ink)}
+.card:hover .go{font-weight:600}
+.card .meta{font-size:14px;color:var(--soft)}
+.card p{margin:2px 0 8px;font-size:15px}
+.card .go{margin-top:auto;font-size:14.5px;color:var(--blue)}
+</style>
+<section class="page" data-p="design"><div class="wrap">
+  <h2>Design work</h2>
+  <p>UI/UX projects for web and mobile products, for clients in Egypt, Germany and the UAE. Full case studies are on <a href="https://www.behance.net/Merna0saiddb18">Behance</a>.</p>
+  <div class="work" id="work"></div>
+</div></section>
+
+<style>
+.soon{border:1px dashed var(--line);border-radius:12px;padding:clamp(28px,5vw,48px);text-align:center}
+.soon h3{font-size:24px;margin-bottom:8px}
+.soon p{margin:0 auto;color:var(--soft)}
+</style>
+<section class="page" data-p="blog"><div class="wrap">
+  <h2>Blog</h2>
+  <div class="soon">
+    <h3>Coming soon</h3>
+    <p>Posts on research, teaching, AI, technology and design, plus lessons from my PhD journey and life in academia.</p>
+  </div>
+</div></section>
+
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding-block:22px 36px;color:var(--soft);font-size:14.5px}
+.foot p{margin:0 0 4px}
+.socials{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px!important}
+.socials a{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--soft);font-size:18px;transition:color .15s,background .15s,border-color .15s}
+.socials a:hover,.socials a:focus-visible{color:#fff;background:var(--brand);border-color:var(--brand);text-decoration:none}
+.socials span{margin-left:6px}
+</style>
+<footer class="foot"><div class="wrap">
+  <p>Merna Said Mohamed · Faculty of Informatics and Computer Science, German International University, Cairo, Egypt</p>
+  <p class="socials"><a class="b-mail" href="mailto:merna0said@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a><a class="b-sch" href="https://scholar.google.com/citations?user=fQIMCIUAAAAJ" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a><a class="b-orc" href="https://orcid.org/0009-0000-1707-9868" aria-label="ORCID"><i class="ai ai-orcid"></i></a><a class="b-in" href="https://www.linkedin.com/in/merna-said-761534167" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a class="b-be" href="https://www.behance.net/Merna0saiddb18" aria-label="Behance"><i class="fa-brands fa-behance"></i></a><span>merna0said@gmail.com</span></p>
+</div></footer>
+
+<script>
+{
+  const apps=[
+    {n:'Konsilmed UG',m:'Germany · Medical consultation · 2021 — now',d:'UI/UX design for one of the most promising medical consultation services on the German market.'},
+    {n:'NRJ Egypt',m:'Egypt · Radio',d:'UI/UX design for the Egyptian branch of the international radio station NRJ.'},
+    {n:'Tseppas',m:'Egypt · Food',d:'UI/UX design for one of the first and best-known Egyptian pastry brands.'},
+    {n:'eMafs Keyboard',m:'UAE · Majid Al Futtaim',d:'Keyboard app reflecting the identity of the Majid Al Futtaim group.'},
+    {n:'Soma Bay Transportation',m:'Egypt · Mobility',d:'Two connected apps, one for drivers and one for clients.'}
+  ];
+  document.getElementById('work').innerHTML=apps.map(a=>`<a class="card" href="https://www.behance.net/Merna0saiddb18"><h3>${a.n}</h3><span class="meta">${a.m}</span><p>${a.d}</p><span class="go">View on Behance →</span></a>`).join('');
+
+  const pages=[...document.querySelectorAll('.page')];
+  const navs=[...document.querySelectorAll('#links a')];
+  const show=()=>{
+    const id=(location.hash||'#home').slice(1);
+    const hit=pages.some(p=>p.dataset.p===id)?id:'home';
+    pages.forEach(p=>{p.hidden=p.dataset.p!==hit});
+    navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+hit));
+    window.scrollTo(0,0);
+  };
+  window.addEventListener('hashchange',show);
+  show();
+  requestAnimationFrame(()=>window.scrollTo(0,0));
+}
+</script>
+</body>
+</html>
